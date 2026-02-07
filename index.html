@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <!-- VERY IMPORTANT FOR MOBILE -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>For You 🌹</title>
+
+  <style>
+    body {
+      background: linear-gradient(#ff9a9e, #fad0c4);
+      min-height: 100vh;
+      margin: 0;
+      font-family: 'Comic Sans MS', cursive;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      font-size: 22px;
+    }
+
+    h1 {
+      font-size: 2rem;
+    }
+
+    h2 {
+      font-size: 1.6rem;
+    }
+
+    p {
+      font-size: 1.2rem;
+      line-height: 1.6;
+    }
+
+    button {
+      padding: 16px 28px;
+      font-size: 20px;
+      border-radius: 30px;
+      border: none;
+      background: #ff4d6d;
+      color: white;
+      cursor: pointer;
+      margin: 10px;
+    }
+
+    .hidden {
+      display: none;
+    }
+
+    .heart {
+      font-size: 120px;
+      animation: beat 1s infinite;
+    }
+
+    @keyframes beat {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.2); }
+      100% { transform: scale(1); }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div id="step1">
+    <h1>Hello sir jiii 😌</h1>
+    <button onclick="next1()">Click me 🌹</button>
+  </div>
+
+  <div id="step2" class="hidden">
+    <h1>🌹 A beautiful rose for a beautiful person 🌹</h1>
+    <button onclick="next2()">Next 💕</button>
+  </div>
+
+  <div id="step3" class="hidden">
+    <h2>Do you love me? 😳</h2>
+    <button onclick="wrong()">No</button>
+    <button onclick="wrong()">Maybe</button>
+    <button onclick="right()">Yes ❤️</button>
+  </div>
+
+  <div id="step4" class="hidden">
+    <h2>Hehe 😌 you do love me 💕</h2>
+    <button onclick="right()">Yes yes ❤️</button>
+  </div>
+
+  <div id="step5" class="hidden">
+    <div class="heart">❤️</div>
+    <h1>I love you 😘</h1>
+    <button onclick="next3()">Press karo 💌</button>
+  </div>
+
+  <div id="step6" class="hidden">
+    <h2>💌</h2>
+    <p>
+      I love you so much 💖<br><br>
+      No matter where life takes us,<br>
+      this feeling will always stay special.<br><br>
+      You are calm, comfort, and happiness 🫂<br><br>
+      Happy Rose Day 🌹
+    </p>
+  </div>
+
+  <script>
+    function next1() {
+      step1.style.display = "none";
+      step2.style.display = "block";
+    }
+
+    function next2() {
+      step2.style.display = "none";
+      step3.style.display = "block";
+    }
+
+    function wrong() {
+      step3.style.display = "none";
+      step4.style.display = "block";
+    }
+
+    function right() {
+      step3.style.display = "none";
+      step4.style.display = "none";
+      step5.style.display = "block";
+    }
+
+    function next3() {
+      step5.style.display = "none";
+      step6.style.display = "block";
+    }
+  </script>
+
+</body>
+</html>
